@@ -1,0 +1,1 @@
+The `NetBox Community DeviceType-Library` requires all data contributions be conform to a set data structure. This ensures we have valid data to import into the upstream NetBox application. Each definition will have its own page, along with some information on how this definition should be used, its valid options and an example of a valid data structure.
