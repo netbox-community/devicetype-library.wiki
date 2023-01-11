@@ -1,1 +1,0 @@
-The `NetBox Community DeviceType-Library` relies on valid data definitions in order to stay accurate and usable. Please refer to the subsequent Wiki pages when validating your configuration. You may also use the [schema definitions](https://github.com/netbox-community/devicetype-library/blob/master/schema) files as a reference.
